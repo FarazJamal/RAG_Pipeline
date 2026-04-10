@@ -1,0 +1,7 @@
+requests
+pdfplumber
+streamlit
+dotenv
+sentence_transformers
+faiss-cpu
+
